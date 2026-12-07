@@ -129,6 +129,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://stackin.io/)
 - [Documentation](https://docs.stackin.io)
+- [OpenAPI (published by the provider)](https://docs.stackin.io/openapi.json)
+- [API catalog (RFC 9727)](https://docs.stackin.io/.well-known/api-catalog)
 - [Getting started](https://docs.stackin.io/blog/quickstart)
 - [Pricing](https://app.stackin.io/pricing)
 - [Sign up](https://app.stackin.io/signup)
